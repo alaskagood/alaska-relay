@@ -1,5 +1,7 @@
 # Alaska Relay
 
+[![Tests](https://github.com/alaskagood/alaska-relay/actions/workflows/tests.yml/badge.svg)](https://github.com/alaskagood/alaska-relay/actions/workflows/tests.yml)
+
 **A durable webhook outbox with an inspectable delivery history.**
 
 Python 3.11+ · SQLite · zero runtime dependencies · early release
